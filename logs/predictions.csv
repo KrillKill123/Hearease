@@ -1,0 +1,13 @@
+tracking_id,timestamp,barangay_case_id,Case_Type,Settlement_Type,Severity,Relationship,Num_Complainants,Num_Respondents,Lockdown_Status,pred_hearings,pred_days,status
+BTN-0001-Alarm and Scandal-Amicable Settlement-20251209122809,2025-12-09T12:28:09.528385,BTN-0001,Alarm and Scandal,Amicable Settlement,1,Neighbor,1.0,1.0,Normal,1.0,6.0,Pending
+BTN-0001-Alarm and Scandal-Arbitration-20251209122809,2025-12-09T12:28:09.577428,BTN-0001,Alarm and Scandal,Arbitration,1,Neighbor,1.0,1.0,Normal,3.0,15.0,Pending
+BTN-0001-Alarm and Scandal-Certificate to File Action-20251209122809,2025-12-09T12:28:09.620918,BTN-0001,Alarm and Scandal,Certificate to File Action,1,Neighbor,1.0,1.0,Normal,3.0,17.0,Pending
+BTN-0001-Alarm and Scandal-Dismissed-20251209122809,2025-12-09T12:28:09.665238,BTN-0001,Alarm and Scandal,Dismissed,1,Neighbor,1.0,1.0,Normal,3.0,16.0,Pending
+BTN-0002-Family Support (Financial)-Amicable Settlement-20251209123228,2025-12-09T12:32:28.526044,BTN-0002,Family Support (Financial),Amicable Settlement,2,Family,1.0,1.0,Normal,5.0,35.0,Pending
+BTN-0002-Family Support (Financial)-Arbitration-20251209123228,2025-12-09T12:32:28.571497,BTN-0002,Family Support (Financial),Arbitration,2,Family,1.0,1.0,Normal,5.0,34.0,Pending
+BTN-0002-Family Support (Financial)-Certificate to File Action-20251209123228,2025-12-09T12:32:28.615013,BTN-0002,Family Support (Financial),Certificate to File Action,2,Family,1.0,1.0,Normal,7.0,45.0,Pending
+BTN-0002-Family Support (Financial)-Dismissed-20251209123228,2025-12-09T12:32:28.662251,BTN-0002,Family Support (Financial),Dismissed,2,Family,1.0,1.0,Normal,5.0,34.0,Pending
+BTN-003-Family Support (Financial)-Amicable Settlement-20251209123442,2025-12-09T12:34:42.270883,BTN-003,Family Support (Financial),Amicable Settlement,2,Family,1.0,1.0,Normal,5.0,35.0,Pending
+BTN-003-Family Support (Financial)-Arbitration-20251209123442,2025-12-09T12:34:42.316498,BTN-003,Family Support (Financial),Arbitration,2,Family,1.0,1.0,Normal,5.0,34.0,Pending
+BTN-003-Family Support (Financial)-Certificate to File Action-20251209123442,2025-12-09T12:34:42.361726,BTN-003,Family Support (Financial),Certificate to File Action,2,Family,1.0,1.0,Normal,7.0,45.0,Pending
+BTN-003-Family Support (Financial)-Dismissed-20251209123442,2025-12-09T12:34:42.405524,BTN-003,Family Support (Financial),Dismissed,2,Family,1.0,1.0,Normal,5.0,34.0,Pending
